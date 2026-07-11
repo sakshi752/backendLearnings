@@ -1,0 +1,6 @@
+- we have few http methods
+1. Get : to get some data from server
+2. Post : when we want to send data, we use this when we want to submit some data
+3. put: put some data on server
+4. patch: used to change some data
+5. delete: used to delete a data

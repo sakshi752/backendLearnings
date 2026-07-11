@@ -1,0 +1,2 @@
+- middleware is a middle plugin..before going to any route control is goes through middleware.
+- there can be more than one middleware

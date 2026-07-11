@@ -1,0 +1,7 @@
+- client request a server,over there event queue comes into play. Each request keeps on queuing in event queue. And those request is executed one by one in FIFO order in event loop.
+
+- request can be blocking operations(synchronous) and non blocking(asyncsynchronous)
+
+- non blocking operation will be executed
+
+- blocking operation need a thread/worker to perform task.(thread pool is pool of thread which is responsible to perform blocking tasks). threads are limited and by default we have 4 threads. If we are developing high scale product it is good practice to go for non-blocking operations 

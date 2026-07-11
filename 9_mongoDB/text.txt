@@ -1,0 +1,8 @@
+- no-sql document based database
+- strong support for aggregation pipes
+- works on bson format
+- best for node applications
+
+Schema - Define the structure
+  Schema - model
+  Using model we do crud operations
