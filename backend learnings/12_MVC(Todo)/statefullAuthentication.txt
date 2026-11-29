@@ -1,0 +1,39 @@
+Stateful Authentication
+
+In stateful authentication, the server remembers the user.
+
+Usually this is done using a session.
+
+Flow
+1. User logs in
+        │
+        ▼
+2. Server creates a session
+        │
+        ▼
+3. Session stored in database/Redis/memory
+
+session123 → User42
+        │
+        ▼
+4. Browser receives session ID in a cookie
+
+Set-Cookie:
+sessionId=session123
+        │
+        ▼
+5. Browser sends the cookie automatically
+        │
+        ▼
+6. Server looks up session123
+        │
+        ▼
+7. Finds User42
+
+Here, the server stores something like:
+
+Session Store
+
+session123 → User42
+session456 → User18
+session789 → User9

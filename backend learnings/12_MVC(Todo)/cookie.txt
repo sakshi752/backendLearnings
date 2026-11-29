@@ -1,0 +1,11 @@
+A cookie is a small piece of text data stored by the browser.
+
+The server sets a cookie using the Set-Cookie response header.
+
+The browser stores it and automatically includes it in future requests to the same site.
+
+Cookies are commonly used for sessions, authentication, and user preferences.
+
+Security attributes like HttpOnly, Secure, and SameSite make cookies safer.
+
+In modern Node.js/Express applications, it's common to store a JWT in an HttpOnly cookie for authentication.
